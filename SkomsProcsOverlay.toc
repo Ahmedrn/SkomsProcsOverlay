@@ -1,0 +1,81 @@
+## Interface: 30300
+## Title: |cff33ff99Skom's|r Procs Overlay
+## Notes: Spell alert overlays around your character when a proc is ready. 3.3.5a port of SpellActivationOverlay by Vinny/Ennvina.
+## Version: 1.2.3
+## Author: Skom
+## SavedVariables: SkomsProcsOverlayDB, SkomsLauncherDB
+## X-SAO-Build: wrath
+## X-Original-Addon: SpellActivationOverlay 3.1.4 by Vinny/Ennvina (MIT)
+
+# The original SpellActivationOverlay.lua, SpellActivationOverlay.xml, the spell alert sound and all textures were created by Blizzard Entertainment, Inc.
+#
+# World of Warcraft®: Cataclysm®
+# ©2010 Blizzard Entertainment, Inc. All rights reserved. Cataclysm is a trademark, and World of Warcraft, Warcraft and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and/or other countries.
+#
+# World of Warcraft®: Mists of Pandaria®
+# ©2012 Blizzard Entertainment, Inc. All rights reserved. Mists of Pandaria, World of Warcraft, Warcraft and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and/or other countries.
+#
+# World of Warcraft®: Warlords of Draenor™
+# ©2014 Blizzard Entertainment, Inc. All rights reserved. Warlords of Draenor is a trademark, and World of Warcraft, Warcraft and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and/or other countries.
+#
+
+libs\embeds.xml
+about.lua
+
+components\compat.lua
+components\constants.lua
+components\project.lua
+components\util.lua
+
+components\aura.lua
+components\auracontainer.lua
+components\bucket.lua
+components\display.lua
+components\effect.lua
+components\events.lua
+components\glow.lua
+components\hash.lua
+components\item.lua
+components\overlay.lua
+components\rune.lua
+components\shutdown.lua
+components\sound.lua
+components\spell.lua
+components\tr.lua
+components\trigger.lua
+components\variable.lua
+
+variables\actionusable.lua
+variables\aurastacks.lua
+variables\custom.lua
+variables\execute.lua
+variables\itemset.lua
+variables\stance.lua
+variables\talent.lua
+
+textures\texname.lua
+
+classes\common.lua
+classes\deathknight.lua
+classes\druid.lua
+classes\hunter.lua
+classes\mage.lua
+classes\paladin.lua
+classes\priest.lua
+classes\rogue.lua
+classes\shaman.lua
+classes\warlock.lua
+classes\warrior.lua
+
+options\defaults.lua
+options\db.lua
+options\questions.lua
+options\variables.lua
+options\classoptions.lua
+options\overlayoptions.lua
+options\variants.lua
+options\panel.lua
+
+SpellActivationOverlay.lua
+SpellActivationOverlay.xml
+launcher.lua

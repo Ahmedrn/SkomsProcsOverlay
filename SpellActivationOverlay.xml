@@ -1,0 +1,22 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+	<!-- SpellActivationOverlay.lua is loaded by the .toc just before this file. 3.3.5a: overlays, their animations and countdown texts are built in Lua (SpellActivationOverlay_CreateOverlay) -->
+	<Frame name="SpellActivationOverlayContainerFrame" parent="UIParent">
+		<Size x="256" y="256"/>
+		<Anchors>
+			<Anchor point="CENTER"/>
+		</Anchors>
+		<Frames>
+			<Frame name="SpellActivationOverlayAddonFrame" alpha="0.5">
+				<Anchors>
+					<Anchor point="TOPLEFT"/>
+					<Anchor point="BOTTOMRIGHT"/>
+				</Anchors>
+				<Scripts>
+					<OnLoad>SpellActivationOverlay_OnLoad(self)</OnLoad>
+					<OnEvent>SpellActivationOverlay_OnEvent(self, event, ...)</OnEvent>
+				</Scripts>
+			</Frame>
+		</Frames>
+	</Frame>
+</Ui>
