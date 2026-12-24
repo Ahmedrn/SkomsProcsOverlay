@@ -239,6 +239,17 @@ local options = {
                     get = function() return DB().alert.countdown.visual ~= 0 end,
                     set = function(_, v) DB().alert.countdown.visual = v and 1 or 0; SAO:ApplySpellAlertTimer() end,
                 },
+                stanceColor = {
+                    type = "toggle", order = 16.6, name = "Wrong stance color",
+                    desc = "Warrior alerts turn blue and grey when you are not in a stance that can use the spell.",
+                    disabled = alertsOff,
+                    get = function() return DB().alert.stanceColor ~= false end,
+                    set = function(_, v)
+                        DB().alert.stanceColor = v
+                        local c = SAO.Class[select(2, UnitClass("player"))]
+                        if c and c.UPDATE_SHAPESHIFT_FORM then c.UPDATE_SHAPESHIFT_FORM(SAO) end -- recolor the alerts up now
+                    end,
+                },
                 countdown = {
                     type = "range", order = 17, name = "Countdown text size", desc = "Seconds left, written on the alert. 0 hides it.",
                     min = 0, max = 7, step = 0.1,

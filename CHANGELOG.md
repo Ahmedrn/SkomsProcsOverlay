@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 (2026-12-24)
+
+- New option "Wrong stance color" (on by default): turn it off to keep warrior alerts in their normal color in any stance.
+
 ## 1.2.3 (2026-12-22)
 
 - No more SAO warnings or errors in chat: they only show with Debug turned on.

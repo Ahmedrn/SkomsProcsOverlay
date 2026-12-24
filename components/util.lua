@@ -38,6 +38,10 @@ end
 function SAO:Info(prefix,msg,...)
 print(WrapTextInColor(ShortAddonName..": "..msg,LIGHTBLUE_FONT_COLOR),...)
 end
+-- wrong-stance recolor is on unless alert.stanceColor is false (nil = default on)
+function SAO:IsInAlertStance(o)
+return not o.stances or SkomsProcsOverlayDB.alert.stanceColor==false or o.stances[GetShapeshiftForm()]==true
+end
 function SAO:HasDebug()
 return SkomsProcsOverlayDB and SkomsProcsOverlayDB.debug
 end
@@ -603,7 +607,7 @@ o.inStance=nil
 SAO:DeactivateOverlay(key)
 return true
 end
-local inStance=not o.stances or o.stances[GetShapeshiftForm()]==true
+local inStance=SAO:IsInAlertStance(o)
 local r,g,b=255,255,255
 if not inStance then r,g,b=64,140,255 end
 local list=SAO.Frame.overlaysInUse[key]
@@ -623,7 +627,7 @@ return true
 end,
 restance=function(self)
 local o=self.overlay
-if o and o.stances and o.inStance~=nil and (o.stances[GetShapeshiftForm()]==true)~=o.inStance then
+if o and o.stances and o.inStance~=nil and SAO:IsInAlertStance(o)~=o.inStance then
 self:showOverlay()
 end
 end,
